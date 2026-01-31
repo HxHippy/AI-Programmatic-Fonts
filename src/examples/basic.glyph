@@ -1,0 +1,28 @@
+# Basic glyph programming examples
+# Each line is a complete program
+
+# Generate range and sum
+Σ ⍳ 10
+
+# Reverse an array
+⌽ [5, 4, 3, 2, 1]
+
+# Take first 3 elements
+3 ↑ [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# Calculate mean
+μ [10, 20, 30, 40, 50]
+
+# Find unique elements
+∪ [1, 1, 2, 2, 3, 3, 3]
+
+# Variable assignment and use
+x ← 5
+y ← 10
+x + y
+
+# Dot product of two vectors
+[1, 2, 3] ⊙ [4, 5, 6]
+
+# Chain operations: sum of first 5 elements of range
+Σ 5 ↑ ⍳ 20

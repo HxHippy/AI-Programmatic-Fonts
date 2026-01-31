@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-magenta: #BD00E2;
+  --brand-orange: #FF6B35;
+  --brand-green: #23AE4B;
+  --brand-yellow: #EDC903;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0a0a;
+  color: #F8FAFC;
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #161616;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brand-magenta);
+  border-radius: 4px;
+}
+
+::selection {
+  background: rgba(189, 0, 226, 0.3);
+}
+
+/* Code/Glyph styling */
+.glyph-text {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.25rem;
+  letter-spacing: 0.05em;
+}
+
+.glyph-symbol {
+  color: var(--brand-magenta);
+  font-weight: 600;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, var(--brand-magenta) 0%, var(--brand-orange) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glass effect */
+.glass {
+  background: rgba(17, 17, 17, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Glow effect */
+.glow-magenta {
+  box-shadow: 0 0 20px rgba(189, 0, 226, 0.3);
+}
+
+.glow-green {
+  box-shadow: 0 0 20px rgba(35, 174, 75, 0.3);
+}
+
+/* Button styles */
+.btn-primary {
+  background: linear-gradient(135deg, var(--brand-magenta) 0%, var(--brand-orange) 100%);
+  color: white;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(189, 0, 226, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--brand-magenta);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(189, 0, 226, 0.5);
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(189, 0, 226, 0.1);
+  border-color: var(--brand-magenta);
+}
+
+/* Code editor container */
+.editor-container {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Result display */
+.result-box {
+  font-family: 'Fira Code', monospace;
+  background: #0d0d0d;
+  border: 1px solid rgba(35, 174, 75, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.result-success {
+  border-color: rgba(35, 174, 75, 0.5);
+}
+
+.result-error {
+  border-color: rgba(239, 68, 68, 0.5);
+}
+
+/* Token comparison */
+.token-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.token-badge-glyph {
+  background: rgba(189, 0, 226, 0.2);
+  color: #D64AF0;
+}
+
+.token-badge-trad {
+  background: rgba(161, 161, 170, 0.2);
+  color: #A1A1AA;
+}
+
+.token-badge-saved {
+  background: rgba(35, 174, 75, 0.2);
+  color: #4AC76A;
+}
+
+/* Glyph reference table */
+.glyph-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.glyph-table th,
+.glyph-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glyph-table th {
+  font-weight: 600;
+  color: #A1A1AA;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.glyph-table tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.glyph-table .symbol {
+  font-family: 'Fira Code', monospace;
+  font-size: 1.5rem;
+  color: var(--brand-magenta);
+}
