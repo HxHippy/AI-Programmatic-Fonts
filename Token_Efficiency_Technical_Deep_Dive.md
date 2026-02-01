@@ -46,7 +46,7 @@ Create token: aaa
 | Item | Frequency | Merge Priority |
 |------|-----------|---|
 | "the" (English) | ~7% of all text | Merged early (high) |
-| "🦀" (seahorse emoji) | ~0.0001% | Never merged, stays as bytes |
+| "🦀" (crab emoji) | ~0.0001% | Never merged, stays as bytes |
 | "∈" (membership) | ~0.01% in math texts | Medium (gets merged in models trained on math) |
 | "カ" (Japanese char) | ~2% in Japanese text | High in Japanese-optimized models |
 
@@ -101,7 +101,7 @@ F0 9F A6 80 (hex) = 4 bytes = 11110000 10011111 10100110 10000000
 
 ### 2.2 Why Emoji Tokenize Badly
 
-A seahorse emoji (🦀):
+A crab emoji (🦀):
 1. Encodes as 4 UTF-8 bytes: `F0 9F A6 80`
 2. These 4 bytes likely **never appeared together** in training data
 3. BPE never creates a merged token for this sequence

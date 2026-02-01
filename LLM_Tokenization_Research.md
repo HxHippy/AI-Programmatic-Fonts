@@ -45,7 +45,7 @@ Custom glyph-based systems can **genuinely reduce token counts in LLM interactio
 | Emoji | 3-4 bytes | 1-10 tokens (varies widely) |
 | Rare Unicode symbols | 1-4 bytes | Often 3-10+ tokens |
 
-**Example:** The seahorse emoji 🦀 can tokenize into **10+ separate byte tokens**, while "the" costs 1 token.
+**Example:** The crab emoji 🦀 can tokenize into **10+ separate byte tokens**, while "the" costs 1 token.
 
 ### 1.3 Why Unusual Unicode Fails
 
